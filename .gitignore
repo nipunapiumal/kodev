@@ -1,0 +1,29 @@
+# Secrets and local config
+wp-config.php
+.htaccess
+.htaccess.*
+*.htaccess
+.env*
+
+# Generated or private content
+wp-content/uploads/
+wp-content/cache/
+wp-content/litespeed/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/wpcf7_uploads/
+wp-content/aiowps_backups/
+wp-content/advanced-cache.php
+wp-content/themes/KODEV/cache/combined.*
+seraph-accel-img-compr-redir.conf
+
+# Dumps, logs, archives
+*.sql
+*.log
+error_log
+*.tgz
+*.zip
+*.bak
+*.bk
+
+.DS_Store
